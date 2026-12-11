@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "headline": "OpenAI 发布新旗舰模型 **GPT-6.3 Astra**：官方称它在编程、视觉设计和专业工作上更强，第一次能直接理解动态画面和声音；今天起向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推送，同一套餐下 Plus、Pro、Business 的可用量是 GPT-6.2 Astra 的 3 倍。"
+  },
   {
    "date": "2026-12-11",
    "headline": "Claude 官方宣布 **Claude Duet**（一个会主动查看你连接的邮箱和日历、不用等你开口就接手工作的智能体）结束研究预览：取消等候名单，向 Pro、Max、Ultra 和 Team 订阅者开放，覆盖 150 多个国家；欧洲经济区、英国和瑞士暂不支持。"
